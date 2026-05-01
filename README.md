@@ -1,4 +1,4 @@
-# DPWR Prototype — `dpwr_prototype_8.py`
+# DPWR Prototype — `dpwr_prototype_poc.py`
 
 **Decision Provenance Guided Workflow Repair (DPWR)**  
 Proof-of-concept implementation accompanying the IEEE short paper:  
